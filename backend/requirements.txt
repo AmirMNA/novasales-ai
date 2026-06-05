@@ -1,5 +1,5 @@
 fastapi
-uvicorn
+uvicorn[standard]
 sqlalchemy
 pydantic
 pydantic-settings
@@ -10,3 +10,5 @@ requests
 python-dotenv
 alembic
 email-validator
+psycopg2-binary
+python-dotenv
